@@ -1,0 +1,43 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.tcs</groupId>
+  <artifactId>jdbc-servlet-jsp-crud-with-mysql</artifactId>
+  <packaging>war</packaging>
+  <version>0.0.1-SNAPSHOT</version>
+  <name>jdbc-servlet-jsp-crud-with-mysql Maven Webapp</name>
+  <url>http://maven.apache.org</url>
+ <properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+</properties>
+  <dependencies>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>3.8.1</version>
+      <scope>test</scope>
+    </dependency>
+    <!-- Source: https://mvnrepository.com/artifact/com.mysql/mysql-connector-j -->
+<dependency>
+    <groupId>com.mysql</groupId>
+    <artifactId>mysql-connector-j</artifactId>
+    <version>8.4.0</version>
+    <scope>compile</scope>
+</dependency>
+  </dependencies>
+  <build>
+    <finalName>jdbc-servlet-jsp-crud-with-mysql</finalName>
+    <!-- Add exec plugin so user can run main classes with mvn exec:java -->
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>3.1.0</version>
+        <configuration>
+          <mainClass>com.jspider.jdbc_servlet_jsp_crud_with_mysql_db.jdbc.controller.InsertStudentController</mainClass>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>
